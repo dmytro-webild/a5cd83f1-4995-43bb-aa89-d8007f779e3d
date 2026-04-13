@@ -44,7 +44,9 @@ export default function LandingPage() {
           name: "Contact",
           id: "contact",
         },
-      ]}
+      
+        { name: "Blog", id: "/blog" },
+]}
       brandName="Grand Aura Hotel"
     />
   </div>
